@@ -23,7 +23,6 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
-/* Tiêu đề chính 2 dòng */
 .article-box h1 {
     font-family: "Times New Roman", Times, serif;
     font-size: 26px;
@@ -40,7 +39,6 @@ body {
     margin-top: 4px;
 }
 
-/* Ảnh banner ngang */
 .banner-img {
     display: block;
     width: 100%;
@@ -50,7 +48,6 @@ body {
     margin: 16px 0;
 }
 
-/* Các đoạn văn thân bài */
 .body-text {
     font-family: "Times New Roman", Times, serif;
     font-size: 17px;
@@ -64,7 +61,6 @@ body {
     margin-bottom: 0;
 }
 
-/* Chữ cái đầu rơi (Drop Cap) màu đỏ */
 p.body-text::first-letter {
     font-family: "Times New Roman", Times, serif;
     color: #C62828;
@@ -75,7 +71,6 @@ p.body-text::first-letter {
     padding: 0.1rem 0.35rem 0 0;
 }
 
-/* Thanh tiêu đề phụ căn phải */
 .sub-banner {
     font-family: "Times New Roman", Times, serif;
     background-color: #1565C0;
@@ -88,7 +83,6 @@ p.body-text::first-letter {
     margin: 18px 0 14px 0;
 }
 
-/* Thích ứng màn hình nhỏ */
 @media (max-width: 640px) {
     .article-box {
         padding: 20px;
