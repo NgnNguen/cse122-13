@@ -32,7 +32,6 @@ body {
     margin: 0 0 22px 0;
 }
 
-/* Bố cục 2 cột với CSS Grid */
 .two-col-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -84,7 +83,6 @@ body {
     margin-top: 22px;
 }
 
-/* Thích ứng màn hình nhỏ */
 @media (max-width: 640px) {
     .two-col-layout {
         grid-template-columns: 1fr;
