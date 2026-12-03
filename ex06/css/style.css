@@ -28,7 +28,6 @@ body {
     margin-bottom: 22px;
 }
 
-/* Bố cục 2 cột */
 .two-col-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -43,7 +42,6 @@ body {
     border-radius: 6px;
 }
 
-/* Bảng dữ liệu */
 .food-table {
     width: 100%;
     background-color: #FFFFFF;
@@ -84,7 +82,6 @@ body {
     text-align: left;
 }
 
-/* Thích ứng màn hình nhỏ */
 @media (max-width: 640px) {
     .two-col-layout {
         grid-template-columns: 1fr;
