@@ -14,7 +14,6 @@ body {
     padding: 24px;
 }
 
-/* Khung bài viết */
 .article-box {
     width: 100%;
     max-width: 820px;
@@ -25,7 +24,6 @@ body {
     overflow: hidden;
 }
 
-/* Tiêu đề bài viết */
 .article-box h1 {
     font-family: "Times New Roman", Times, serif;
     text-align: center;
@@ -34,7 +32,6 @@ body {
     margin-bottom: 18px;
 }
 
-/* Đoạn dẫn nhập (Sapo) */
 .sapo {
     font-family: "Times New Roman", Times, serif;
     background-color: #0b3d5c;
@@ -47,7 +44,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* Ảnh nổi bên phải */
 .float-img {
     width: 280px;
     float: right;
@@ -56,7 +52,6 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* Hai đoạn thân bài */
 .body-text {
     font-family: "Times New Roman", Times, serif;
     font-size: 17px;
@@ -70,7 +65,6 @@ body {
     margin-bottom: 0;
 }
 
-/* Chữ cái đầu rơi (Drop Cap) */
 p.body-text::first-letter {
     font-family: "Times New Roman", Times, serif;
     color: #0b3d5c;
@@ -81,7 +75,6 @@ p.body-text::first-letter {
     padding: 0.1rem 0.4rem 0 0;
 }
 
-/* Thích ứng màn hình nhỏ */
 @media (max-width: 640px) {
     .article-box {
         padding: 20px;
